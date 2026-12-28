@@ -29,22 +29,29 @@ public class WikipediaMobileTests {
     @Test(priority = 1, description = "Поиск статьи и открытие первого результата")
     public void testSearchAndOpenArticle() {
         searchPage.openSearchTab();
-        searchPage.enterSearchTerm("Artificial Intelligence");
+        searchPage.enterSearchTerm("Artificial intelligence");
         searchPage.openFirstResult();
-        Assert.assertNotNull(driver.getCurrentUrl(), "URL статьи не должен быть null");
+        String title = searchPage.getArticleTitle();
+        Assert.assertNotNull(title, "Статья не открылась");
+        Assert.assertFalse(title.isEmpty(), "Статья открылась, но заголовок пустой");
     }
 
-    @Test(priority = 2, description = "Проверка заголовка открытой статьи")
+    @Test(priority = 2, description = "Проверка заголовка статьи")
     public void testArticleTitleDisplayed() {
+        searchPage.openSearchTab();
+        searchPage.enterSearchTerm("Artificial intelligence");
+        searchPage.openFirstResult();
         String title = searchPage.getArticleTitle();
         Assert.assertNotNull(title, "Заголовок статьи должен быть отображён");
         Assert.assertFalse(title.isEmpty(), "Заголовок статьи не должен быть пустым");
     }
 
-    @Test(priority = 3, description = "Прокрутка статьи до элемента и проверка его наличия")
+    @Test(priority = 3, description = "Прокрутка статьи")
     public void testScrollArticle() {
-        driver.findElement(io.appium.java_client.AppiumBy.androidUIAutomator(
-                "new UiScrollable(new UiSelector().scrollable(true)).scrollForward()"));
+        searchPage.openSearchTab();
+        searchPage.enterSearchTerm("Artificial intelligence");
+        searchPage.openFirstResult();
+        searchPage.scrollDown();
         Assert.assertTrue(true, "Прокрутка выполнена");
     }
 

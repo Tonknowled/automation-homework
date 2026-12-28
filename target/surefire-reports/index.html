@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">4 methods,   4 passed</span>
+                    <span class="method-stats">3 methods,   3 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,22 +103,17 @@
                     <div class="method-list-content passed suite-Surefire_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="tests.WebTests" class="method navigator-link" hash-for-method="testHomePageTitle">testHomePageTitle</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="mobile.tests.WikipediaMobileTests" class="method navigator-link" hash-for-method="testArticleTitleDisplayed">testArticleTitleDisplayed</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="tests.WebTests" class="method navigator-link" hash-for-method="testLanguageNavigation">testLanguageNavigation</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="mobile.tests.WikipediaMobileTests" class="method navigator-link" hash-for-method="testScrollArticle">testScrollArticle</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="tests.WebTests" class="method navigator-link" hash-for-method="testMainElementsDisplayed">testMainElementsDisplayed</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="tests.WebTests" class="method navigator-link" hash-for-method="testSearchReturnsResults">testSearchReturnsResults</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="mobile.tests.WikipediaMobileTests" class="method navigator-link" hash-for-method="testSearchAndOpenArticle">testSearchAndOpenArticle</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Surefire_suite -->
@@ -136,43 +131,34 @@
           <div class="suite-Surefire_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">tests.WebTests</span>
+              <span class="class-name">mobile.tests.WikipediaMobileTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testHomePageTitle">
-                  </a> <!-- testHomePageTitle -->
-                  <span class="method-name">testHomePageTitle</span>
+                  <a name="testArticleTitleDisplayed">
+                  </a> <!-- testArticleTitleDisplayed -->
+                  <span class="method-name">testArticleTitleDisplayed</span>
                   <em>
-(Главная страница открывается и заголовок корректен)                  </em>
+(Проверка заголовка статьи)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="testLanguageNavigation">
-                  </a> <!-- testLanguageNavigation -->
-                  <span class="method-name">testLanguageNavigation</span>
+                  <a name="testScrollArticle">
+                  </a> <!-- testScrollArticle -->
+                  <span class="method-name">testScrollArticle</span>
                   <em>
-(Навигация: переход по языковой ссылке открывает нужный раздел)                  </em>
+(Прокрутка статьи)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="testMainElementsDisplayed">
-                  </a> <!-- testMainElementsDisplayed -->
-                  <span class="method-name">testMainElementsDisplayed</span>
+                  <a name="testSearchAndOpenArticle">
+                  </a> <!-- testSearchAndOpenArticle -->
+                  <span class="method-name">testSearchAndOpenArticle</span>
                   <em>
-(Отображение ключевых элементов главной страницы)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testSearchReturnsResults">
-                  </a> <!-- testSearchReturnsResults -->
-                  <span class="method-name">testSearchReturnsResults</span>
-                  <em>
-(Поиск статьи возвращает корректный результат)                  </em>
+(Поиск статьи и открытие первого результата)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -188,7 +174,7 @@
 &lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;tests.WebTests&quot;/&gt;
+      &lt;class name=&quot;mobile.tests.WikipediaMobileTests&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
 &lt;/suite&gt; &lt;!-- Surefire suite --&gt;
@@ -228,28 +214,24 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(4);
+data.addRows(3);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'testSearchReturnsResults')
-data.setCell(0, 2, 'tests.WebTests')
-data.setCell(0, 3, 1830);
+data.setCell(0, 1, 'testArticleTitleDisplayed')
+data.setCell(0, 2, 'mobile.tests.WikipediaMobileTests')
+data.setCell(0, 3, 48901);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'testHomePageTitle')
-data.setCell(1, 2, 'tests.WebTests')
-data.setCell(1, 3, 699);
+data.setCell(1, 1, 'testSearchAndOpenArticle')
+data.setCell(1, 2, 'mobile.tests.WikipediaMobileTests')
+data.setCell(1, 3, 48795);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'testLanguageNavigation')
-data.setCell(2, 2, 'tests.WebTests')
-data.setCell(2, 3, 695);
-data.setCell(3, 0, 3)
-data.setCell(3, 1, 'testMainElementsDisplayed')
-data.setCell(3, 2, 'tests.WebTests')
-data.setCell(3, 3, 205);
+data.setCell(2, 1, 'testScrollArticle')
+data.setCell(2, 2, 'mobile.tests.WikipediaMobileTests')
+data.setCell(2, 3, 19346);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 3 seconds</span>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -275,30 +257,26 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">tests.WebTests</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">mobile.tests.WikipediaMobileTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setUp</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <span class="method-name">testHomePageTitle</span>
-                <span class="method-start">1352 ms</span>
+                <span class="method-name">testSearchAndOpenArticle</span>
+                <span class="method-start">18345 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">testSearchReturnsResults</span>
-                <span class="method-start">2058 ms</span>
+                <span class="method-name">testArticleTitleDisplayed</span>
+                <span class="method-start">67141 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">testMainElementsDisplayed</span>
-                <span class="method-start">3890 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">testLanguageNavigation</span>
-                <span class="method-start">4097 ms</span>
+                <span class="method-name">testScrollArticle</span>
+                <span class="method-start">116043 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">4793 ms</span>
+                <span class="method-start">135390 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
